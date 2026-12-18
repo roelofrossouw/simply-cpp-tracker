@@ -1,0 +1,15 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/SimplyCppFunctions.cmake")
+
+find_or_install_package(sc-core simply-cpp-dev simply-cpp 4.0.0)
+# listener.h: sc::tcp, sc::ip_endpoint.
+find_or_install_package(sc-net simply-cpp-net-dev simply-cpp-net 1.0.0)
+find_or_install_package(sc-tcp simply-cpp-tcp-dev simply-cpp-tcp 5.0.1)
+# commands.h: sc::redis::client.
+find_or_install_package(sc-redis simply-cpp-redis-dev simply-cpp-redis 5.0.0)
+# The library links them; a static build needs them.
+find_or_install_package(sc-kafka simply-cpp-kafka-dev simply-cpp-kafka 6.0.0)
+find_or_install_package(sc-rest-server simply-cpp-rest-server-dev simply-cpp-rest-server 3.2.0)
+
+include("${CMAKE_CURRENT_LIST_DIR}/sc-trackerTargets.cmake")

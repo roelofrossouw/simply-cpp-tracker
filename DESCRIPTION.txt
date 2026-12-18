@@ -1,0 +1,1 @@
+C++20 base for GPS tracker listeners: TCP devices to Kafka, with figures, commands and a REST interface
